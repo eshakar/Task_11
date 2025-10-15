@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  background-color: black;
+  height: 100%;
+  width: 100%;
+  display: grid;
+  padding: 2% 15%;
+  gap: 10px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 2fr 1fr;
+  grid-template-areas: "box1 box2 box2 box2" "box1 box3 box4 box5";
+}
+
+.box1 {
+  background-image: url(https://media.tenor.com/H2igtHQPQrUAAAAM/durga-mata.gif);
+  background-size: cover;
+  background-position: center;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  grid-area: box1;
+}
+
+.box2 {
+  background-image: url(https://i.pinimg.com/originals/7c/0a/be/7c0abee40e61abb2bc5bea0f5fbae60b.gif);
+  background-size: cover;
+  background-position: top;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  grid-area: box2;
+}
+
+.box3 {
+  background-image: url(https://media.tenor.com/aD_I4JF9HDYAAAAM/jai-maa-kaali-good-morning.gif);
+  background-size: cover;
+  background-position: top;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  grid-area: box3;
+}
+
+.box4 {
+  background-image: url(https://media.tenor.com/iEuB0gAUPn0AAAAM/jai-maa-kaali-good-morning.gif);
+  background-size: cover;
+  background-position: center;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  grid-area: box4;
+}
+
+.box5 {
+  background-image: url(https://64.media.tumblr.com/256b194c29cb7df78a5fb6ed63db55c2/87027c1347325a7c-16/s400x600/d027c1707cb58f22907f174d76906b32df0cc915.gif);
+  background-size: cover;
+  background-position: top;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background-repeat: no-repeat;
+  border-radius: 20px;
+  grid-area: box5;
+}/*# sourceMappingURL=style.css.map */
